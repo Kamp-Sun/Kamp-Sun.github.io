@@ -1,0 +1,29 @@
+{% assign clips = site.data.project_videos[include.group] %}
+{% if clips %}
+<div class="project-videos" data-video-group>
+    <div class="video-tools">
+        <strong>{% if page.lang == 'zh-CN' %}抓放动作对照{% else %}Pick-and-place comparison{% endif %}</strong>
+        <button type="button" class="video-toggle" hidden
+                data-play="{% if page.lang == 'zh-CN' %}同步播放{% else %}Play together{% endif %}"
+                data-pause="{% if page.lang == 'zh-CN' %}全部暂停{% else %}Pause all{% endif %}">
+        </button>
+    </div>
+    <div class="video-grid">
+        {% for clip in clips %}
+        {% assign label = clip.label %}
+        {% if page.lang == 'zh-CN' %}{% assign label = clip.label_zh %}{% endif %}
+        {% assign stem = '/assets/videos/' | append: include.group | append: '/' | append: clip.file %}
+        {% assign video_url = stem | append: '.mp4' | relative_url %}
+        <figure>
+            <video width="416" height="240" controls playsinline muted preload="none"
+                   aria-label="{{ label | escape }}" poster="{{ stem | append: '.jpg' | relative_url }}" src="{{ video_url }}">
+                <a href="{{ video_url }}">{{ label }}</a>
+            </video>
+            <figcaption>{{ label }}</figcaption>
+        </figure>
+        {% endfor %}
+    </div>
+    <p class="small text-muted mb-0">{% if page.lang == 'zh-CN' %}圆桌两段对比仿真输入和生成结果。方桌两段保持动作、深度和边缘条件一致，只更换首帧中的桌面材质。{% else %}The round-table pair compares the simulation with the generated video. The square-table pair changes only the surface in the first frame, keeping the motion, depth and edge inputs fixed.{% endif %}</p>
+    <p class="small text-muted mb-0" role="status" hidden>{% if page.lang == 'zh-CN' %}当前浏览器无法同步播放，请单独播放各段视频。{% else %}This browser could not play all four videos together. Use the controls on each video instead.{% endif %}</p>
+</div>
+{% endif %}

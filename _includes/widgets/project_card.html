@@ -14,7 +14,7 @@
     </h6>
     <div class="project-list">
         {% for item in projects limit:include.limit %}
-        <div class="project-item{% unless forloop.last %} border-bottom border-gray{% endunless %}">
+        <div{% if item.video_group %} id="{{ item.video_group | escape }}"{% endif %} class="project-item{% unless forloop.last %} border-bottom border-gray{% endunless %}">
             {% if item.cover %}
             <div class="project-cover-col">
                 <img class="project-cover lazy" data-src="{{ item.cover | relative_url }}" alt="{{ item.name }}">
@@ -36,6 +36,10 @@
                 {% endif %}
                 {% if item.description %}
                 <div class="small mb-2">{{ item.description }}</div>
+                {% endif %}
+                {% if item.video_group %}
+                    {% include widgets/project_videos.html group=item.video_group %}
+                    {% assign has_video_group = true %}
                 {% endif %}
                 {% if item.tags %}
                 <div class="project-tags mb-2">
@@ -63,4 +67,7 @@
     </h6>
     {% endunless %}
 </div>
+{% endif %}
+{% if has_video_group %}
+<script defer src="{{ '/assets/js/project_videos.js' | relative_url }}"></script>
 {% endif %}

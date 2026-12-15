@@ -1,0 +1,13 @@
+anker:
+  - file: round-simulation
+    label: Round table · Simulation
+    label_zh: 圆桌抓放 · 仿真输入
+  - file: round-generated
+    label: Round table · Generated video
+    label_zh: 圆桌抓放 · 生成视频
+  - file: square-wood
+    label: Wood table · Generated video
+    label_zh: 木纹方桌 · 生成视频
+  - file: square-marble
+    label: Marble table · Generated video
+    label_zh: 大理石方桌 · 生成视频
