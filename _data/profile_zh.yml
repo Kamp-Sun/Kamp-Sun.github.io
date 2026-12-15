@@ -9,6 +9,9 @@ short_bio: >-
     我是孙前普，香港科技大学跨学科自选主修课程（IIP）的博士生，导师是<a href="https://scholar.google.com/citations?user=ootCmkEAAAAJ&amp;hl=en" target="_blank" rel="noopener">韩思睿博士</a>和<a href="https://anyirao.com/" target="_blank" rel="noopener">饶安逸博士</a>。我还与<a href="https://scholar.google.com/citations?user=voqw10cAAAAJ&amp;hl=en" target="_blank" rel="noopener">张尚航博士</a>合作开展具身智能研究。我的研究方向包括具身智能、自动驾驶、多模态大语言模型和三维感知。
   </p>
   <p>
+    我目前研究机器人如何在多步操作中发现并纠正失误。在 <a href="#tsv">TSV</a> 中，机械臂一旦确认抓空，就会取消接下来的放置动作，重新抓取目标。
+  </p>
+  <p>
     我在清华大学获得计算机技术硕士学位，师从<a href="https://scholar.google.com/citations?user=fYdxi2sAAAAJ&amp;hl=en" target="_blank" rel="noopener">袁春教授</a>，主要研究自动驾驶中的占用感知，以及多模态模型在具身智能中的应用。
   </p>
 
@@ -24,23 +27,29 @@ education:
   date: 2018 年 9 月至 2022 年 6 月
 
 internships:
+- name: 腾讯 Robotics X / 福田实验室
+  position: 机器人算法实习生
+  description: 参与 TSV 长程操作算法研发，将目标定位和短期观测用于动作预测。在真机上测试抓放顺序变化、目标切换和抓空重试，验证机器人能否在失败后继续完成任务。
+  date: 2026 年 7 月至今
 - name: 北京智源人工智能研究院
   position: 具身智能算法实习生
+  description: 研究具身操作的视觉语言动作模型（VLA），探索如何用人类演示视频做隐式数据增强，以及如何融合不同来源的操作数据。
   date: 2025 年 4 月至 11 月
 - name: 元戎启行
   position: 自动驾驶算法实习生
+  description: 主导端到端红绿灯感知开发。使用 Sparse4D 提取时空特征，微调 Qwen2.5-VL，再将其能力蒸馏到轻量模型。模型通过实车验证。
   date: 2024 年 12 月至 2025 年 4 月
-- name: 后摩智能
+- name: 清华大学智能产业研究院（AIR） / 滴滴
   position: 自动驾驶算法实习生
-  date: 2024 年 6 月至 12 月
-- name: 清华大学智能产业研究院（AIR）
-  position: 自动驾驶算法实习生
+  description: 参与 LiON 项目，清洗和过滤滴滴的激光雷达点云数据，训练离群点检测模型并制作论文图表。
   date: 2023 年 3 月至 9 月
 
 projects:
-- name: 福田实验室 / 腾讯 Robotics X
-  position: 机器人研究项目
-  date: 2026 年 7 月至今
 - name: 晶泰科技
   position: 基于视觉语言动作模型（VLA）的实验室自动化
+  description: 主导开发实验室自动化流程，利用 VLA 模型控制机器人抓放样品、跨区域运输和操作仪器。结合可穿戴 UMI 设备与真机演示，同步采集图像、惯性测量和机器人状态数据。
   date: 2025 年 12 月至今
+- name: 安克创新
+  position: Real2Sim2Real 数据生成与机器人策略训练
+  date: 2026 年 9 月至今
+  description: 用智能体搭建仿真场景，再用视频生成模型将仿真画面转换为接近实拍效果的操作视频。改变场景布局，让同一任务覆盖不同的物体摆放方式，再用这些数据训练 π<sub>0.5</sub> 机器人策略。

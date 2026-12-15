@@ -26,6 +26,9 @@ short_bio: >-
     I am a Ph.D. student in the Individualized Interdisciplinary Program at the Hong Kong University of Science and Technology, advised by <a href="https://scholar.google.com/citations?user=ootCmkEAAAAJ&hl=en" target="_blank">Dr. Sirui Han</a> and <a href="https://anyirao.com/" target="_blank">Dr. Anyi Rao</a>. I also collaborate with <a href="https://scholar.google.com/citations?user=voqw10cAAAAJ&hl=en" target="_blank">Dr. Shanghang Zhang</a> on embodied AI research. My research interests include embodied AI, autonomous driving, multimodal large language models, and 3D perception.
   </p>
   <p>
+    I study how robots detect and recover from mistakes during multi-step tasks. With <a href="#tsv">TSV</a>, a robot that misses a grasp can interrupt its planned motions and try again before moving on.
+  </p>
+  <p>
     Previously, I received my master's degree in Computer Technology from Tsinghua University, where I worked with <a href="https://scholar.google.com/citations?user=fYdxi2sAAAAJ&hl=en" target="_blank">Prof. Yuan Chun</a> on occupancy perception for autonomous driving and multimodal models for embodied intelligence.
   </p>
 
@@ -53,26 +56,32 @@ education:
 #   date: Sep. 2019 - Jul. 2021
 
 internships:
+- name: Tencent Robotics X / Futian Lab
+  position: Robotics Algorithm Intern
+  description: Developed long-horizon manipulation algorithms for TSV using target locations and recent observations to predict actions. Tested whether a physical robot could follow new pick-and-place orders, switch targets, and recover from missed grasps.
+  date: Jul. 2026 - present
 - name: Beijing Academy of Artificial Intelligence
   position: Embodied AI Algorithm Intern
+  description: Studied how human demonstration videos can augment training for vision-language-action (VLA) models and how to combine manipulation data from different sources.
   date: Apr. 2025 - Nov. 2025
 - name: DeepRoute.ai
   position: Autonomous Driving Algorithm Intern
+  description: Led end-to-end traffic light perception. Used Sparse4D to extract spatiotemporal features, fine-tuned Qwen2.5-VL, and distilled it into a smaller model that passed on-vehicle tests.
   date: Dec. 2024 - Apr. 2025
-- name: Houmo AI
+- name: Tsinghua AIR / DiDi
   position: Autonomous Driving Algorithm Intern
-  date: Jun. 2024 - Dec. 2024
-- name: AIR
-  position: Autonomous Driving Algorithm Intern
+  description: Cleaned and filtered LiDAR point clouds from DiDi, trained outlier detection models, and prepared figures for the LiON paper.
   date: Mar. 2023 - Sep. 2023
 
 projects:
-- name: Futian Lab / Tencent Robotics X
-  position: Robotics Project
-  date: Jul. 2026 - present
 - name: XtalPi
   position: Laboratory Automation with VLA Models
+  description: Led development of a VLA system for sample handling, transport between workstations, and instrument operation. Synchronized images, IMU readings, and robot states from wearable UMI devices and robot demonstrations for training.
   date: Dec. 2025 - present
+- name: Anker Innovations
+  position: Real2Sim2Real Data Generation and Robot Policy Training
+  date: Sep. 2026 - present
+  description: Built simulated scenes with an agent and used a video generation model to make the simulated footage look like real camera recordings. Varied object layouts for the same task and trained the π<sub>0.5</sub> policy on the resulting data.
 
 awards:
 # - name: Award name
