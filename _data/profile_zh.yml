@@ -1,0 +1,46 @@
+primary_name: 孙前普
+secondary_name: Qianpu Sun
+positions:
+- name: 具身智能与自动驾驶
+- name: 香港科技大学
+wechat_prompt: 添加微信时，请注明姓名和所在单位。
+short_bio: >-
+  <p>
+    我是孙前普，香港科技大学跨学科自选主修课程（IIP）的博士生，导师是<a href="https://scholar.google.com/citations?user=ootCmkEAAAAJ&amp;hl=en" target="_blank" rel="noopener">韩思睿博士</a>和<a href="https://anyirao.com/" target="_blank" rel="noopener">饶安逸博士</a>。我还与<a href="https://scholar.google.com/citations?user=voqw10cAAAAJ&amp;hl=en" target="_blank" rel="noopener">张尚航博士</a>合作开展具身智能研究。我的研究方向包括具身智能、自动驾驶、多模态大语言模型和三维感知。
+  </p>
+  <p>
+    我在清华大学获得计算机技术硕士学位，师从<a href="https://scholar.google.com/citations?user=fYdxi2sAAAAJ&amp;hl=en" target="_blank" rel="noopener">袁春教授</a>，主要研究自动驾驶中的占用感知，以及多模态模型在具身智能中的应用。
+  </p>
+
+education:
+- name: 香港科技大学
+  position: 跨学科自选主修（IIP）博士在读
+  date: 2026 年至今
+- name: 清华大学
+  position: 计算机技术硕士
+  date: 2023 年 9 月至 2026 年 6 月
+- name: 天津科技大学
+  position: 计算机技术学士
+  date: 2018 年 9 月至 2022 年 6 月
+
+internships:
+- name: 北京智源人工智能研究院
+  position: 具身智能算法实习生
+  date: 2025 年 4 月至 11 月
+- name: 元戎启行
+  position: 自动驾驶算法实习生
+  date: 2024 年 12 月至 2025 年 4 月
+- name: 后摩智能
+  position: 自动驾驶算法实习生
+  date: 2024 年 6 月至 12 月
+- name: 清华大学智能产业研究院（AIR）
+  position: 自动驾驶算法实习生
+  date: 2023 年 3 月至 9 月
+
+projects:
+- name: 福田实验室 / 腾讯 Robotics X
+  position: 机器人研究项目
+  date: 2026 年 7 月至今
+- name: 晶泰科技
+  position: 基于视觉语言动作模型（VLA）的实验室自动化
+  date: 2025 年 12 月至今

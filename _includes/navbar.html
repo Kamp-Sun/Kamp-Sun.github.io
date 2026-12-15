@@ -1,17 +1,32 @@
-<nav class="navbar navbar-expand-sm navbar-light fixed-top mb-5 shadow-sm">
-    <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
-        <a class="navbar-brand"><strong>{{site.data.profile.navbar_name}}</strong></a>
-        <button class="navbar-toggler" style="font-size: 1em; padding: 0.5em;" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-            <i class="fas fa-map"></i> Menu
+{% assign current = site.data.navigation.pages | where: "name", page.navbar_title | first %}
+{% assign home = '/' %}
+{% assign cv = site.data.profile.cv_link %}
+{% if page.lang == 'zh-CN' %}
+    {% assign home = '/zh/' %}
+    {% assign cv = site.data.profile.cv_link_zh %}
+{% endif %}
+<nav class="navbar navbar-expand-md navbar-light fixed-top mb-5 shadow-sm">
+    <div class="{{ page.container_class | default: 'container-lg' }}">
+        <a class="navbar-brand" href="{{ home | relative_url }}"><strong>{% if page.lang == 'zh-CN' %}{{ site.data.profile_zh.primary_name }}{% else %}{{ site.data.profile.navbar_name }}{% endif %}</strong></a>
+        {% if current %}
+        <div class="language-switch ml-auto ml-md-3 order-md-last" role="group" aria-label="{% if page.lang == 'zh-CN' %}切换语言{% else %}Language{% endif %}">
+            <a lang="en" hreflang="en" href="{{ current.url | relative_url }}" aria-label="English"{% unless page.lang == 'zh-CN' %} aria-current="page"{% endunless %}>EN</a>
+            <a lang="zh-CN" hreflang="zh-CN" href="{{ current.url | prepend: '/zh' | relative_url }}" aria-label="中文"{% if page.lang == 'zh-CN' %} aria-current="page"{% endif %}>中文</a>
+        </div>
+        {% endif %}
+        <button class="navbar-toggler ml-2" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="{% if page.lang == 'zh-CN' %}展开或收起导航{% else %}Toggle navigation{% endif %}">
+            <span class="navbar-toggler-icon"></span>
         </button>
-
         <div class="collapse navbar-collapse" id="navbarResponsive">
             <ul class="navbar-nav ml-auto">
                 {% for item in site.data.navigation.pages %}
+                {% assign href = item.url %}
+                {% if page.lang == 'zh-CN' %}{% assign href = href | prepend: '/zh' %}{% endif %}
                 <li class="nav-item {% if item.name == page.navbar_title or include.active_page == item.name %}active{% endif %}">
-                    <a class="nav-link" href="{{ item.url | relative_url }}">{{ item.name }}</a>
+                    <a class="nav-link" href="{{ href | relative_url }}"{% if item.name == page.navbar_title %} aria-current="page"{% endif %}>{% if page.lang == 'zh-CN' %}{{ item.name_zh }}{% else %}{{ item.name }}{% endif %}</a>
                 </li>
                 {% endfor %}
+                <li class="nav-item"><a class="nav-link cv-link" type="application/pdf" href="{{ cv | relative_url }}">{% if page.lang == 'zh-CN' %}简历{% else %}CV{% endif %}</a></li>
             </ul>
         </div>
     </div>

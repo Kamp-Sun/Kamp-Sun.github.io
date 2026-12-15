@@ -12,30 +12,30 @@
                                 class="figure-img img-fluid" 
                                 data-toggle="tooltip" 
                                 data-placement="top" 
-                                title="{{ site.data.profile.portrait_caption }}">
+                                alt="{{ profile.primary_name }}" title="{{ profile.primary_name }}">
                         </div>
                         <div class="mb-3 d-md-none text-center">
-                            <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="Portrait">
+                            <img src="{{ site.data.profile.portrait_url | relative_url }}" class="rounded-circle" style="max-width: 50%;" alt="{{ profile.primary_name }}">
                         </div>
                         {% endif %}
                     </div>
                 </div>
                 <div class="row">
                     <div class="col text-center h4">
-                        {{ site.data.profile.primary_name }}
+                        {{ profile.primary_name }}
                     </div>
                 </div>
-                {% if site.data.profile.secondary_name %}
+                {% if profile.secondary_name %}
                 <div class="row">
                     <div class="col text-center small text-muted">
-                        {{ site.data.profile.secondary_name }}
+                        {{ profile.secondary_name }}
                     </div>
                 </div>
                 {% endif %}
 
                 <div class="row small">
                     <div class="col text-center">
-                        {% for position in site.data.profile.positions %}
+                        {% for position in profile.positions %}
                         {{ position.name }}<br/>
                         {% endfor %}
                     </div>
@@ -125,6 +125,15 @@
 
                     </div>
                 </div>
+
+                <div class="cv-options">
+                    <a href="{{ site.data.profile.cv_link | relative_url }}" hreflang="en" lang="en" type="application/pdf">
+                        <i class="far fa-file-pdf" aria-hidden="true"></i>English CV
+                    </a>
+                    <a href="{{ site.data.profile.cv_link_zh | relative_url }}" hreflang="zh-CN" lang="zh-CN" type="application/pdf">
+                        <i class="far fa-file-pdf" aria-hidden="true"></i>中文简历
+                    </a>
+                </div>
             </div>
         </div>
     </div>
@@ -136,15 +145,15 @@
     <div class="modal-dialog modal-sm">
         <div class="modal-content">
             <div class="modal-body p-0">
-                <img src="{{ site.data.profile.wechat_qrcode | relative_url }}" class="img-fluid">
+                <img src="{{ site.data.profile.wechat_qrcode | relative_url }}" class="img-fluid" alt="{% if page.lang == 'zh-CN' %}微信二维码{% else %}WeChat QR code{% endif %}">
             </div>
-            {% if site.data.profile.wechat_prompt %}
+            {% if profile.wechat_prompt %}
             <div class="modal-body p-1">
-                {{ site.data.profile.wechat_prompt }}
+                {{ profile.wechat_prompt }}
             </div>
             {% endif %}
             <div class="modal-footer">
-                <button type="button" class="btn btn-primary" data-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary" data-dismiss="modal">{% if page.lang == 'zh-CN' %}关闭{% else %}Close{% endif %}</button>
             </div>
         </div>
     </div>

@@ -1,11 +1,11 @@
+# Match name to the shared navbar_title in each pair of pages.
 pages:
-# NOTE: `name` field must match the `navbar_title` field in the page's front matter to ensure the correct page is highlighted in the navbar.
-#       For example, the `navbar_title` field in `showcase.html` is "Showcase" and the `name` field here should also be "Showcase"
 - name: Home
+  name_zh: 主页
   url: /
 - name: All Publications
+  name_zh: 全部论文
   url: /publications
 - name: Projects
+  name_zh: 项目
   url: /projects
-- name: CV
-  url: /assets/cv.pdf

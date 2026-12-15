@@ -4,6 +4,7 @@ date: 2026-05-20 00:01:00 +0800
 selected: false
 pub: "arXiv"
 pub_date: "2026"
+abstract_zh: 将离线条件记忆引入语言模型预训练，探索扩展模型能力的新方法。
 abstract: >-
   A language model pre-training method that augments scaling with offline conditional memory.
 cover: /assets/images/covers/memory-grafting.jpg

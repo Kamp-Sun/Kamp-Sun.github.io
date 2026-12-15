@@ -250,3 +250,84 @@ div.lazy {
         margin-left: 0;
     }
 }
+
+/* Keep both language choices accessible even when the site menu is collapsed. */
+.language-switch {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    border: 1px solid #e2ddee;
+    background: #f6f4fa;
+    border-radius: 999px;
+}
+
+.language-switch a {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 30px;
+    border-radius: 999px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #594572;
+    text-decoration: none;
+}
+
+.language-switch a:hover {
+    background: #eae4f4;
+}
+
+.language-switch a[aria-current] {
+    background: #5b3f8c;
+    color: white;
+}
+
+.language-switch a:focus-visible, .cv-options a:focus-visible {
+    outline: 2px solid #5b3f8c;
+    outline-offset: 3px;
+}
+
+.cv-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem;
+    margin-top: 0.9rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid #edeaf3;
+}
+
+.cv-options a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.4rem 0.6rem;
+    color: #5b3f8c;
+    border-radius: 0.5rem;
+    background: #f6f4fa;
+    font-size: 0.85rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.cv-options a:hover {
+    background: #ebe6f3;
+    text-decoration: none;
+}
+
+html:lang(zh) .text-profile-bio {
+    line-height: 1.85;
+}
+
+@media (max-width: 767.98px) {
+    .navbar .navbar-toggler {
+        padding: 0.45rem;
+        font-size: 1rem;
+    }
+    .navbar .navbar-brand {
+        margin-right: 0.5rem;
+    }
+    .language-switch a {
+        min-height: 34px;
+    }
+}

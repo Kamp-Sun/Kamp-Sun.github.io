@@ -1,12 +1,13 @@
-{% if site.data.profile.education %}
+{% assign entries = profile | default: site.data.profile %}
+{% if entries.education %}
 <div class="row mt-3">
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
             <div class="card-body p-4">
                 <div class="mx-2 my-1">
-                    <h6>Education</h6>
+                    <h6>{% if page.lang == 'zh-CN' %}教育经历{% else %}Education{% endif %}</h6>
                     <ul class="list-unstyled mb-1">
-                        {% for item in site.data.profile.education %}
+                        {% for item in entries.education %}
                         <li class="media profile-entry mb-2">
                             {% if item.logo %}
                             <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">
@@ -29,19 +30,19 @@
 </div>
 {% endif %}
 
-{% if site.data.profile.experience or site.data.profile.internships or site.data.profile.awards %}
+{% if entries.experience or entries.internships or entries.awards %}
 <div class="row mt-3">
     <div class="col">
         <div class="card border-0 shadow-sm bg-white">
             <div class="card-body p-4">
                 <div class="row" data-masonry='{"percentPosition": true }'>
 
-                    {% if site.data.profile.experience %}
+                    {% if entries.experience %}
                     <div class="col-12">
                         <div class="mx-2 my-1">
-                            <h6>Experience</h6>
+                            <h6>{% if page.lang == 'zh-CN' %}工作经历{% else %}Experience{% endif %}</h6>
                             <ul class="list-unstyled mb-1">
-                                {% for item in site.data.profile.experience %}
+                                {% for item in entries.experience %}
                                 <li class="media profile-entry mb-2">
                                     {% if item.logo %}
                                     <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">
@@ -61,12 +62,12 @@
                     </div>
                     {% endif %}
 
-                    {% if site.data.profile.internships %}
+                    {% if entries.internships %}
                     <div class="col-12">
                         <div class="mx-2 my-1">
-                            <h6>Internships</h6>
+                            <h6>{% if page.lang == 'zh-CN' %}实习经历{% else %}Internships{% endif %}</h6>
                             <ul class="list-unstyled mb-1">
-                                {% for item in site.data.profile.internships %}
+                                {% for item in entries.internships %}
                                 <li class="media profile-entry mb-2">
                                     {% if item.logo %}
                                     <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">
@@ -86,12 +87,12 @@
                     </div>
                     {% endif %}
 
-                    {% if site.data.profile.awards %}
+                    {% if entries.awards %}
                     <div class="col-lg-6">
                         <div class="mx-2 my-1">
-                            <h6>Honors & Awards</h6>
+                            <h6>{% if page.lang == 'zh-CN' %}荣誉奖项{% else %}Honors & Awards{% endif %}</h6>
                             <ul class="list small pl-3 mb-1">
-                                {% for item in site.data.profile.awards %}
+                                {% for item in entries.awards %}
                                 <li>
                                     <div class="d-flex">
                                         <div>{{ item.name }}</div>

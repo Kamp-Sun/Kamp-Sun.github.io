@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ page.lang | default: 'en' }}">
 <!-- Template: https://github.com/luost26/academic-homepage -->
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>{{ page.title }} - {{ site.data.profile.navbar_name }}</title>
+    <title>{{ page.title }} - {% if page.lang == 'zh-CN' %}{{ site.data.profile_zh.primary_name }}{% else %}{{ site.data.profile.navbar_name }}{% endif %}</title>
     <link rel="icon" href="{{ '/assets/images/favicon.ico' | relative_url }}" sizes="any">
     <link rel="icon" type="image/png" href="{{ '/assets/images/favicon.png' | relative_url }}">
     <link rel="icon" type="image/webp" href="{{ '/assets/images/favicon.webp' | relative_url }}">

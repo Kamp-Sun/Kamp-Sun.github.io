@@ -2,8 +2,13 @@
     <div class="{% if page.container_class %}{{ page.container_class }}{% else %}container-lg{% endif %}">
         <div class="row my-3">
             <div class="col text-center text-muted">
-                <div><i>Last updated: {{ "now" | date: "%b %Y" }}</i></div>
+                {% if page.lang == 'zh-CN' %}
+                <div>最近更新于 {{ "now" | date: "%Y 年 %-m 月" }}</div>
+                <div>{{ site.data.profile_zh.primary_name }}</div>
+                {% else %}
+                <div><i>Last updated {{ "now" | date: "%b %Y" }}</i></div>
                 <div>{{ site.data.display.footer_text }}</div>
+                {% endif %}
             </div>
         </div>
     </div>

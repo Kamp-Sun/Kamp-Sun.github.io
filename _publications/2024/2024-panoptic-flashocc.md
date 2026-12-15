@@ -4,6 +4,7 @@ date: 2024-06-01 00:01:00 +0800
 selected: false
 pub: "arXiv"
 pub_date: "2024"
+abstract_zh: 通过预测实例中心，将语义占用预测扩展到全景场景理解，同时保持较高的计算效率。
 abstract: >-
   An efficient baseline that connects semantic occupancy prediction with panoptic scene understanding through instance centers.
 cover: /assets/images/covers/panoptic-flashocc.jpg
