@@ -77,10 +77,10 @@ projects:
 - name: XtalPi
   position: Laboratory Automation with VLA Models
   description: Led development of a VLA system for sample handling, transport between workstations, and instrument operation. Synchronized images, IMU readings, and robot states from wearable UMI devices and robot demonstrations for training.
-  date: Dec. 2025 - present
+  date: Dec. 2025 - Aug. 2026
 - name: Anker Innovations
   position: Real2Sim2Real Data Generation and Robot Policy Training
-  date: Sep. 2026 - present
+  date: Sep. 2026 - Dec. 2026
   description: Built simulated scenes with an agent and used a video generation model to make the simulated footage look like real camera recordings. Varied object layouts for the same task and trained the π<sub>0.5</sub> policy on the resulting data.
 
 awards:
