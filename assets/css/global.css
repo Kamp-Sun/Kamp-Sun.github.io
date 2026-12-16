@@ -269,42 +269,7 @@ div.lazy {
     }
 }
 
-.cv-menu {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-}
-
-.navbar-nav .cv-menu .cv-link {
-    padding-right: .15rem;
-}
-
-.navbar-nav .cv-menu .dropdown-toggle {
-    min-width: 1.75rem;
-    min-height: 2.5rem;
-    padding: 0;
-    background: transparent;
-    border: 0;
-}
-
-.cv-menu .dropdown-menu {
-    min-width: 7.5rem;
-    border: 1px solid #ebe9ee;
-    border-radius: .6rem;
-    box-shadow: 0 .3rem 1rem rgba(0, 0, 0, .08);
-}
-
-.cv-menu .dropdown-item {
-    padding: .45rem 1.15rem;
-}
-
-.cv-menu .dropdown-item:hover,
-.cv-menu .dropdown-item:focus {
-    color: #5b3f8c;
-    background: #f6f4fa;
-}
-
-.cv-menu .nav-link:focus-visible {
+.cv-link:focus-visible {
     outline: 2px solid #5b3f8c;
     outline-offset: 1px;
 }
@@ -319,21 +284,6 @@ div.lazy {
     }
     .navbar .navbar-brand {
         margin-right: 0.5rem;
-    }
-    .navbar-nav .cv-menu .cv-link {
-        min-width: 2.75rem;
-    }
-    .navbar-nav .cv-menu .dropdown-toggle {
-        min-width: 2.75rem;
-        min-height: 2.75rem;
-    }
-    .cv-menu .dropdown-menu {
-        flex-basis: 100%;
-        border: 0;
-        background: transparent;
-        box-shadow: none;
-        margin: 0;
-        padding: 0;
     }
 }
 

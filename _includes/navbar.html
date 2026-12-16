@@ -11,13 +11,8 @@
                     <a class="nav-link" href="{{ item.url | relative_url }}"{% if item.name == page.navbar_title %} aria-current="page"{% endif %}>{{ item.name }}</a>
                 </li>
                 {% endfor %}
-                <li class="nav-item dropdown cv-menu">
-                    <a class="nav-link cv-link" type="application/pdf" href="{{ site.data.profile.cv_link | relative_url }}" aria-label="CV (English PDF)">CV</a>
-                    <button class="nav-link dropdown-toggle" type="button" data-toggle="dropdown" aria-label="Choose CV language" aria-expanded="false" aria-controls="cv-languages"></button>
-                    <div class="dropdown-menu dropdown-menu-right" id="cv-languages" aria-label="CV language">
-                        <a class="dropdown-item" type="application/pdf" hreflang="en" href="{{ site.data.profile.cv_link | relative_url }}">English</a>
-                        <a class="dropdown-item" type="application/pdf" hreflang="zh-CN" lang="zh-CN" href="{{ site.data.profile.cv_link_zh | relative_url }}">中文</a>
-                    </div>
+                <li class="nav-item">
+                    <a class="nav-link cv-link" type="application/pdf" href="{{ site.data.profile.cv_link | relative_url }}" aria-label="CV (English and Chinese PDF)">CV</a>
                 </li>
             </ul>
         </div>
