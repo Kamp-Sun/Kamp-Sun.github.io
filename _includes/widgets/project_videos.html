@@ -1,6 +1,7 @@
 {% assign clips = site.data.project_videos[include.group] %}
 {% if clips %}
-<div class="project-videos" data-video-group>
+<details class="project-videos" data-video-group>
+    <summary>{% if page.lang == 'zh-CN' %}操作演示（{{ clips | size }} 段视频）{% else %}Robot demos ({{ clips | size }} videos){% endif %}</summary>
     <div class="video-tools">
         <strong>{% if page.lang == 'zh-CN' %}抓放动作对照{% else %}Pick-and-place comparison{% endif %}</strong>
         <button type="button" class="video-toggle" hidden
@@ -26,5 +27,5 @@
     </div>
     <p class="small text-muted mb-0">{% if page.lang == 'zh-CN' %}圆桌两段对比仿真输入和生成结果。方桌两段保持动作、深度和边缘条件一致，只更换首帧中的桌面材质。{% else %}The round-table pair compares the simulation with the generated video. The square-table pair changes only the surface in the first frame, keeping the motion, depth and edge inputs fixed.{% endif %}</p>
     <p class="small text-muted mb-0" role="status" hidden>{% if page.lang == 'zh-CN' %}当前浏览器无法同步播放，请单独播放各段视频。{% else %}This browser could not play all four videos together. Use the controls on each video instead.{% endif %}</p>
-</div>
+</details>
 {% endif %}

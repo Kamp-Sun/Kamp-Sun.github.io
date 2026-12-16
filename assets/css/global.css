@@ -355,7 +355,31 @@ html:lang(zh) .text-profile-bio {
 }
 
 .project-videos {
-    margin-top: 1rem;
+    margin-top: .35rem;
+}
+
+.project-videos > summary {
+    display: list-item;
+    width: fit-content;
+    max-width: 100%;
+    padding: .3rem 0;
+    color: #5b3f8c;
+    font-size: .86rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.project-videos > summary:hover {
+    text-decoration: underline;
+}
+
+.project-videos > summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.project-videos[open] > summary {
+    margin-bottom: .45rem;
 }
 
 .video-tools {

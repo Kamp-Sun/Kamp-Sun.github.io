@@ -28,6 +28,12 @@
             videos.forEach(video => video.pause());
         }
 
+        // A fast close/reopen can coalesce two native toggle events.
+        const disclosure = new MutationObserver(() => {
+            if (!group.open) pauseAll(false);
+        });
+        disclosure.observe(group, { attributes: true, attributeFilter: ['open'] });
+
         button.addEventListener('click', async () => {
             if (mode !== 'idle') {
                 pauseAll(false);
@@ -86,6 +92,10 @@
                 if (mode === 'playing' && video.paused) pauseAll(video.ended || video.duration - video.currentTime < 0.12);
             });
             video.addEventListener('play', () => {
+                if (!group.open) {
+                    video.pause();
+                    return;
+                }
                 if (mode === 'loading') {
                     session++;
                     pending?.abort();
