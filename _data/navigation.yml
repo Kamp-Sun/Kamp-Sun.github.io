@@ -1,11 +1,8 @@
-# Match name to the shared navbar_title in each pair of pages.
+# Match each name to the page's navbar_title.
 pages:
 - name: Home
-  name_zh: 主页
   url: /
 - name: All Publications
-  name_zh: 全部论文
   url: /publications
 - name: Projects
-  name_zh: 项目
   url: /projects

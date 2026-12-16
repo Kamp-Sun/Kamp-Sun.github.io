@@ -51,7 +51,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .navbar {
-    background-color: rgba(255, 255, 255, 0.6) !important;
+    background-color: rgba(255, 255, 255, 0.96) !important;
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
 }
@@ -269,47 +269,50 @@ div.lazy {
     }
 }
 
-/* Keep both language choices accessible even when the site menu is collapsed. */
-.language-switch {
-    display: inline-flex;
+.cv-menu {
+    display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    padding: 3px;
-    border: 1px solid #e2ddee;
+}
+
+.navbar-nav .cv-menu .cv-link {
+    padding-right: .15rem;
+}
+
+.navbar-nav .cv-menu .dropdown-toggle {
+    min-width: 1.75rem;
+    min-height: 2.5rem;
+    padding: 0;
+    background: transparent;
+    border: 0;
+}
+
+.cv-menu .dropdown-menu {
+    min-width: 7.5rem;
+    border: 1px solid #ebe9ee;
+    border-radius: .6rem;
+    box-shadow: 0 .3rem 1rem rgba(0, 0, 0, .08);
+}
+
+.cv-menu .dropdown-item {
+    padding: .45rem 1.15rem;
+}
+
+.cv-menu .dropdown-item:hover,
+.cv-menu .dropdown-item:focus {
+    color: #5b3f8c;
     background: #f6f4fa;
-    border-radius: 999px;
 }
 
-.language-switch a {
-    display: grid;
-    place-items: center;
-    min-width: 44px;
-    min-height: 30px;
-    border-radius: 999px;
-    font-size: 0.875rem;
-    font-weight: 700;
-    color: #594572;
-    text-decoration: none;
-}
-
-.language-switch a:hover {
-    background: #eae4f4;
-}
-
-.language-switch a[aria-current] {
-    background: #5b3f8c;
-    color: white;
-}
-
-.language-switch a:focus-visible {
+.cv-menu .nav-link:focus-visible {
     outline: 2px solid #5b3f8c;
-    outline-offset: 3px;
-}
-
-html:lang(zh) .text-profile-bio {
-    line-height: 1.85;
+    outline-offset: 1px;
 }
 
 @media (max-width: 767.98px) {
+    .navbar {
+        background-color: white !important;
+    }
     .navbar .navbar-toggler {
         padding: 0.45rem;
         font-size: 1rem;
@@ -317,8 +320,20 @@ html:lang(zh) .text-profile-bio {
     .navbar .navbar-brand {
         margin-right: 0.5rem;
     }
-    .language-switch a {
-        min-height: 34px;
+    .navbar-nav .cv-menu .cv-link {
+        min-width: 2.75rem;
+    }
+    .navbar-nav .cv-menu .dropdown-toggle {
+        min-width: 2.75rem;
+        min-height: 2.75rem;
+    }
+    .cv-menu .dropdown-menu {
+        flex-basis: 100%;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
     }
 }
 

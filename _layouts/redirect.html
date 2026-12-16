@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <title>Page moved | {{ site.data.profile.navbar_name }}</title>
+    <link rel="canonical" href="{{ page.destination | absolute_url }}">
+    <script>
+        window.location.replace({{ page.destination | relative_url | jsonify }} + window.location.search + window.location.hash);
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url={{ page.destination | relative_url }}"></noscript>
+</head>
+<body>
+    <a href="{{ page.destination | relative_url }}">Continue to {{ site.data.profile.navbar_name }}’s site</a>
+</body>
+</html>
